@@ -51,7 +51,7 @@
         z-index: 1;
         top: -64px;
         left: 91px;
-        mask: url(../assets/avatarshape.svg) no-repeat;
+        mask: url(./assets/avatarshape.svg) no-repeat;
         mask-position: 53% 100%;
 
         @include mq (450px) {

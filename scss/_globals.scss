@@ -1,9 +1,9 @@
 * {
     font-family: 'Kumbh Sans', sans-serif;
     line-height: 150%;
-    // Solo animamos colores (cambio de tema claro/oscuro).
-    // Antes era `transition: all 1s`, que también animaba tamaños y posiciones
-    // al redimensionar la ventana y hacía la página más pesada.
+    // Only animate colors (light/dark theme switch).
+    // Previously `transition: all 1s`, which also animated sizes and positions
+    // on window resize and made the page heavier to render.
     transition: color 1s ease-out, background-color 1s ease-out,
         border-color 1s ease-out, fill 1s ease-out, stroke 1s ease-out;
 }
@@ -47,7 +47,7 @@ body.dark-theme {
     background: #3B3B3B;
 
     .about__avatar {
-        content: url("../assets/JulianNarvaezR.webp");
+        content: url("./assets/JulianNarvaezR.webp");
     }
 
     .svg__primary {

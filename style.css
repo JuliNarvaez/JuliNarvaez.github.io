@@ -6,7 +6,7 @@
   --type-color: #707070;
   --white-color: #ffffff;
   --background-color: #F4F4F4;
-  /* Escala tipográfica — sincronizada con Figma (colección Typography) */
+  /* Type scale — synced with Figma (Typography collection) */
   --font-size-xs: 14px;
   --font-size-sm: 16px;
   --font-size-md: 18px;
@@ -65,7 +65,7 @@ body.dark-theme {
 }
 
 body.dark-theme .about__avatar {
-  content: url("../assets/JulianNarvaezR.webp");
+  content: url("./assets/JulianNarvaezR.webp");
 }
 
 body.dark-theme .svg__primary {
@@ -289,8 +289,8 @@ body.dark-theme .social-media .svg__primary {
   z-index: 1;
   top: -64px;
   left: 91px;
-  -webkit-mask: url(../assets/avatarshape.svg) no-repeat;
-          mask: url(../assets/avatarshape.svg) no-repeat;
+  -webkit-mask: url(./assets/avatarshape.svg) no-repeat;
+          mask: url(./assets/avatarshape.svg) no-repeat;
   -webkit-mask-position: 53% 100%;
           mask-position: 53% 100%;
 }
