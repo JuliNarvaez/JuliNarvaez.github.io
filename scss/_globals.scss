@@ -1,7 +1,21 @@
 * {
     font-family: 'Kumbh Sans', sans-serif;
     line-height: 150%;
-    transition: all 1s ease-out;
+    // Solo animamos colores (cambio de tema claro/oscuro).
+    // Antes era `transition: all 1s`, que también animaba tamaños y posiciones
+    // al redimensionar la ventana y hacía la página más pesada.
+    transition: color 1s ease-out, background-color 1s ease-out,
+        border-color 1s ease-out, fill 1s ease-out, stroke 1s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }
 
 html {

@@ -19,8 +19,20 @@
 * {
   font-family: 'Kumbh Sans', sans-serif;
   line-height: 150%;
-  -webkit-transition: all 1s ease-out;
-  transition: all 1s ease-out;
+  -webkit-transition: color 1s ease-out, background-color 1s ease-out, border-color 1s ease-out, fill 1s ease-out, stroke 1s ease-out;
+  transition: color 1s ease-out, background-color 1s ease-out, border-color 1s ease-out, fill 1s ease-out, stroke 1s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    -webkit-transition-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    -webkit-animation-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 html {
