@@ -1,7 +1,21 @@
 * {
     font-family: 'Kumbh Sans', sans-serif;
     line-height: 150%;
-    transition: all 1s ease-out;
+    // Only animate colors (light/dark theme switch).
+    // Previously `transition: all 1s`, which also animated sizes and positions
+    // on window resize and made the page heavier to render.
+    transition: color 1s ease-out, background-color 1s ease-out,
+        border-color 1s ease-out, fill 1s ease-out, stroke 1s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }
 
 html {
@@ -33,7 +47,7 @@ body.dark-theme {
     background: #3B3B3B;
 
     .about__avatar {
-        content: url("../assets/JulianNarvaezR.webp");
+        content: url("./assets/JulianNarvaezR.webp");
     }
 
     .svg__primary {

@@ -6,7 +6,7 @@
   --type-color: #707070;
   --white-color: #ffffff;
   --background-color: #F4F4F4;
-  /* Escala tipográfica — sincronizada con Figma (colección Typography) */
+  /* Type scale — synced with Figma (Typography collection) */
   --font-size-xs: 14px;
   --font-size-sm: 16px;
   --font-size-md: 18px;
@@ -19,8 +19,20 @@
 * {
   font-family: 'Kumbh Sans', sans-serif;
   line-height: 150%;
-  -webkit-transition: all 1s ease-out;
-  transition: all 1s ease-out;
+  -webkit-transition: color 1s ease-out, background-color 1s ease-out, border-color 1s ease-out, fill 1s ease-out, stroke 1s ease-out;
+  transition: color 1s ease-out, background-color 1s ease-out, border-color 1s ease-out, fill 1s ease-out, stroke 1s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    -webkit-transition-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    -webkit-animation-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 html {
@@ -53,7 +65,7 @@ body.dark-theme {
 }
 
 body.dark-theme .about__avatar {
-  content: url("../assets/JulianNarvaezR.webp");
+  content: url("./assets/JulianNarvaezR.webp");
 }
 
 body.dark-theme .svg__primary {
@@ -277,8 +289,8 @@ body.dark-theme .social-media .svg__primary {
   z-index: 1;
   top: -64px;
   left: 91px;
-  -webkit-mask: url(../assets/avatarshape.svg) no-repeat;
-          mask: url(../assets/avatarshape.svg) no-repeat;
+  -webkit-mask: url(./assets/avatarshape.svg) no-repeat;
+          mask: url(./assets/avatarshape.svg) no-repeat;
   -webkit-mask-position: 53% 100%;
           mask-position: 53% 100%;
 }
