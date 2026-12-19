@@ -78,7 +78,7 @@
         align-items: center;
 
         p {
-            font-size: 29px;
+            font-size: var(--font-size-xl);
             font-weight: var(--font-bold);
             color: var(--white-color);
             line-height: 0;
@@ -152,7 +152,7 @@
         display: grid;
         grid-template-columns: 1fr 340px;
         grid-template-rows: 1fr auto;
-        font-size: 18px;
+        font-size: var(--font-size-md);
         font-weight: var(--font-light);
         color: var(--type-color);
         row-gap: 20px;
